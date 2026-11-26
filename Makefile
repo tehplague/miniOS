@@ -29,7 +29,7 @@ MLIBC_LIBC     := $(MLIBC_SYSROOT)/lib/libc.a
 MLIBC_INCLUDE  := $(MLIBC_SYSROOT)/include
 MLIBC_SYSDEPS  := $(CURDIR)/mlibc-sysdeps
 
-BUSYBOX_VERSION  := 1.37.0
+BUSYBOX_VERSION  := 1.38.0
 BUSYBOX_TAR      := busybox-$(BUSYBOX_VERSION).tar.bz2
 BUSYBOX_URL      := https://busybox.net/downloads/$(BUSYBOX_TAR)
 BUSYBOX_SRC      := $(CURDIR)/busybox-src
